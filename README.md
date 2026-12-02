@@ -1,4 +1,4 @@
-# LeetCode: An AI-Driven Adaptive Learning and Problem Recommendation Framework
+# AI-Driven Adaptive Learning and Problem Recommendation Framework
 
 A self-contained AI-driven adaptive coding learning platform designed to demonstrate personalized Data Structures and Algorithms (DSA) problem recommendation using diagnostic assessment, knowledge tracing, and explainable recommendations.
 
